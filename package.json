@@ -1,0 +1,51 @@
+{
+  "name": "react_ellucian",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@ellucian/ds-icons": "https://cdn.elluciancloud.com/assets/EDS2/7.19.1/umd/path_design_system_icons.tgz",
+    "@ellucian/experience-extension-utils": "https://cdn.elluciancloud.com/assets/SDK/utils/1.0.0/ellucian-experience-extension-utils-1.0.0.tgz",
+    "@ellucian/react-design-system": "https://cdn.elluciancloud.com/assets/EDS2/7.19.1/umd/path_design_system.tgz",
+    "react": "17.0.2",
+    "react-dom": "17.0.2",
+    "react-scripts": "5.0.1",
+    "react-intl": "5.12.5",
+    "react-router-dom": "5.2.0"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "devDependencies": {
+    "@babel/eslint-parser": "7.17.0",
+    "@babel/plugin-transform-runtime": "7.12.1",
+    "@babel/preset-env": "7.12.1",
+    "@babel/preset-react": "7.12.1",
+    "@ellucian/experience-extension": "https://cdn.elluciancloud.com/assets/SDK/7.18.1/ellucian-experience-extension-7.18.1.tgz",
+    "babel-plugin-rewire": "1.2.0",
+    "cross-env": "7.0.2",
+    "dotenv": "8.2.0",
+    "eslint": "8.8.0",
+    "eslint-plugin-import": "2.25.4",
+    "eslint-plugin-jsx-a11y": "6.5.1",
+    "eslint-plugin-react": "7.28.0",
+    "eslint-plugin-react-hooks": "4.6.0",
+    "webpack": "5.99.9",
+    "webpack-cli": "4.10.0",
+    "webpack-dev-server": "4.15.2"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  }
+}
