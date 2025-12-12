@@ -2,6 +2,9 @@
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
+## CLIN comments
+* Code contained in: https://github.com/clin94118/react_ellucian.git
+
 ## Available Scripts
 
 In the project directory, you can run:
